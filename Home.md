@@ -1,0 +1,14 @@
+Welcome to EasyPay app!
+
+This was my final year engineering project. It is an NPCI UPI simulator app.
+-NPCI is National Payments Corporation of India. It handles the payments in India.
+-UPI is Unified Payments Interface. Using this technology, you can pay by simply scanning QR codes of the payee and entering a password.
+
+Features:
+1. Pay a person by scanning a QR code.
+2. Pay a person by upiId or phone no. NOT DONE YET. Felt redundant.
+3. Check account Balance
+4. Register CL to NPCI
+5. Fetch NPCI public Keys.
+
+
